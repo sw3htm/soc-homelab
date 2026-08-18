@@ -1,0 +1,14 @@
+# Credenciales y secretos - nunca subir
+*.pem
+*.key
+*credentials*
+*password*
+.env
+
+# Certificados generados por Wazuh
+certs/
+wazuh-certificates/
+
+# Archivos temporales
+*.log
+*.tmp

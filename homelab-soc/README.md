@@ -1,6 +1,6 @@
 # Homelab SOC
 
-Laboratorio casero de ciberseguridad construido con VMware para practicar administración de sistemas, Blue Team, SOC Analyst, detección, monitoreo, threat hunting, análisis de logs e incident response — con generación posterior de ataques controlados desde Kali para observar cómo se detectan.
+Laboratorio personal de ciberseguridad construido con VMware para practicar administración de sistemas, Blue Team, SOC Analyst, detección y monitoreo, threat hunting, análisis de logs e incident response — con generación posterior de ataques controlados desde Kali para observar cómo se detectan.
 
 ## Objetivo
 
